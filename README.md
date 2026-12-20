@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0766-toeplitz-matrix) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0456-132-pattern](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0456-132-pattern) |
+| [0704-binary-search](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshupadhyay2026/HEY-leet/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
